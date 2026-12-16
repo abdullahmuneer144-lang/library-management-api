@@ -7,11 +7,7 @@ class BookBase(BaseModel):
     author: str
     total_copies:int
 
-class IssuedBookCreate(BaseModel):
-    book_id: int
-    user_id: int
-    issue_date:int
-    return_date:int
+
 
 class BookCreate(BookBase):
     price : float
@@ -29,10 +25,6 @@ class UserCreate(BaseModel):
     username:str
     passward:str
     role:str
-
-class Userlogin(BaseModel):
-    username:str
-    passward: str
 
 class UserResponse(BaseModel):
     id: int
